@@ -1,4 +1,12 @@
+Hi, I’m Hugo Baraúna 👋
+
+I’m a software engineer and founder. I’ve spent my career building software businesses, sometimes writing the code and sometimes working on product and go-to-market.
+
+Today I work as a developer advocate at Dashbit, and I also run the Elixir Radar newsletter. Previously, I co-founded Plataformatec, a Brazilian software consultancy, where the Elixir programming languaged was created. After 11 years of growth, Nubank acquired it.
+
 ## Selected talks
+
+I have given several talks at conferences over the years. Here are some of them
 
 - **Distributed Erlang Lessons from Livebook** · ElixirConf EU 2026 · [Talk page](https://www.elixirconf.eu/participants/hugo-barauna/)
 - **The Architecture Behind Deploying Livebook Apps with Livebook Teams** · ElixirConf US 2025 ([video](https://www.youtube.com/watch?v=WkUHchb2pY4)) and [Alchemy Conf 2025](https://alchemyconf.com/speakers)
